@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/news-image-20261127/alexchen950615/news-image-20261127/rank.svg)](https://make.fun/bounty/news-image-20261127/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
 [![reward](https://make.fun/badge/news-image-20261127/alexchen950615/news-image-20261127/reward.svg)](https://make.fun/bounty/news-image-20261127?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
 
-One image summing up the world news of Friday 27 November 2026: a front-page style illustration headed by the date, with six panels — the Thanksgiving storm disrupting the US, explosions on three tankers in the Strait of Hormuz, Trump urging Putin to pull back military aggression, the EU budget deadlock over a $49 billion Ukraine loan, Kim Jong Un calling for wider deployment of tactical nuclear weapons, and the US clearing SpaceX to launch up to a million orbital data-centre satellites.
+A front-page style picture that packs the world news of Friday 27 November 2026 into six panels: the Thanksgiving storm battering the United States (about 400 flights cancelled and 724,000 households left without power), three tankers blowing up in the Strait of Hormuz, Trump pressing Putin to pull his military aggression back, the EU budget talks deadlocked with a $49 billion Ukraine loan stuck, Kim Jong Un demanding a bigger North Korean nuclear programme, and the United States approving SpaceX to put up to a million data-centre satellites in orbit.
 
 ## Run it
 
@@ -12,11 +12,11 @@ One image summing up the world news of Friday 27 November 2026: a front-page sty
 mkdir -p out && MAKEFUN_OUTPUT_DIR=out python3 main.py
 ```
 
-`main.py` copies `entry.png` (1024×1024, under 1 MiB) to `$MAKEFUN_OUTPUT_DIR/entry.png`, using only the Python standard library.
+`main.py` takes the finished `entry.png` (1024×1024, under 1 MiB) and drops it into `$MAKEFUN_OUTPUT_DIR/entry.png`. It uses nothing but the Python standard library, and it verifies the file fits the size gates before it writes anything.
 
 ## Competition
 
-Entry for the make.fun bounty [news-image-20261127](https://make.fun/bounty/news-image-20261127) — sum up 27 November's world news in one image.
+This is an entry for the make.fun bounty [news-image-20261127](https://make.fun/bounty/news-image-20261127): sum up 27 November's world news in one image.
 
 ## License
 
